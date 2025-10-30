@@ -1,0 +1,59 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://hypescience.com/wp-content/uploads/2014/06/Space.tga_.jpg);
+    background-size: 100% 100%;
+}
+#quadrado{
+    width: 350px;
+    height: 350px;
+    background-image: url(https://i.pinimg.com/736x/0f/bf/03/0fbf032c519635b6e95cd09fd2f8bb3d.jpg);
+    background-size: 100% 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* atalho: nome, duração, ritmo e repetições */
+    animation: buraconegro 5s ease-in-out infinite, explodir 5s linear infinite;
+}
+
+/* criando uma animação */
+@keyframes buraconegro{
+    0%{
+        transform: scale(1);
+    }
+    25%{
+        transform: scale(0.8);
+        background-color: black;
+        border-radius: 50%;
+    }
+    75%{
+        transform: scale(0);
+        background-color: rgb(96, 94, 93);
+        border-radius: 50%;
+    }
+    100%{
+        transform: scale(1);
+        background-color: rgb(135, 27, 27);
+    }
+}
+@keyframes explodir{
+    0%{
+        
+    }
+    50%{
+        background-image: url(https://img1.picmix.com/output/stamp/normal/7/1/8/4/1944817_4359e.gif);
+        background-size: 100% 100%;
+        border: none;
+        color: transparent;
+        transform: translateX(100px) rotate(180deg);
+    }
+    100%{
+        display: none;
+        border: none;
+        color: transparent;
+    }
+}
